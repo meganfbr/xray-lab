@@ -1,0 +1,6 @@
+X-ray Lab — tahap 1
+Ekstrak isi ZIP ke D:\2RevFracture\Streamlit, bukan sebagai subfolder.
+Timpa app.py dan .streamlit/config.toml. Pertahankan models, config, evaluation, .git, .venv, requirements.txt.
+Jalankan dari CMD: .venv\Scripts\python.exe -m streamlit run app.py
+Tahap ini mengubah UI dan mempertahankan inferensi aktual; Grad-CAM dan feature map belum diimplementasikan.
+Contoh opsional: assets/samples/00.png sampai 10.png sesuai indeks class_names.json (Normal = 07.png).
